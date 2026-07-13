@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard - Station Météo Dynamique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <span class="icon-cloud">☁️</span>
+                <h1>MétéoVision</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Dashboard</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <form id="weather-form" novalidate>
+                <div class="search-group">
+                    <label for="city-input" class="visually-hidden">Rechercher une ville</label>
+                    <input 
+                        type="text" 
+                        id="city-input" 
+                        placeholder="Veuillez entrer le nom d'une ville (ex: Goyavier)..." 
+                        autocomplete="off"
+                    >
+                    <button type="submit">Rechercher 👉</button>
+                </div>
+                <div id="error-message" class="error-text" role="alert"></div>
+            </form>
+        </section>
+
+        <div id="loading-spinner" class="spinner-container hidden">
+            <div class="spinner"></div>
+            <p>Chargement des données météo...</p>
+        </div>
+
+        <section id="weather-result" class="weather-section hidden">
+            <div class="weather-card">
+                <header class="card-header">
+                    <span class="geo-icon">📍</span>
+                    <h2 id="weather-location">Jacmel, Haiti</h2>
+                    <p class="subtitle">Current Weather</p>
+                </header>
+
+                <div class="card-body">
+                    <div class="weather-main">
+                        <span id="weather-icon" class="weather-visual">☀️</span>
+                        <div class="temperature-container">
+                            <span id="weather-temp" class="temperature">21.5</span><span class="unit">°C</span>
+                        </div>
+                    </div>
+
+                    <div class="weather-details">
+                        <div class="detail-item">
+                            <span class="detail-icon">🌤️</span>
+                            <div class="detail-info">
+                                <p id="weather-status" class="detail-value">Partly Cloudy</p>
+                                <p class="detail-label">Condition</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-icon">💨</span>
+                            <div class="detail-info">
+                                <p id="weather-wind" class="detail-value">14.2 km/h</p>
+                                <p class="detail-label">Wind Speed</div>p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="card-footer">
+                    <p>Updated just now</p>
+                </footer>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ISTEAH - LOG3500 Devoir 2. Tous droits réservés.</p>
+    </footer>
+
+    <!-- LIAISON DU SCRIPT JAVASCRIPT -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -17,7 +17,6 @@ Ce projet consiste en une application web responsive fonctionnant comme une stat
 * **Accessibilité Numérique (a11y)** : Gestion sémantique des états d'erreur avec l'attribut `aria-invalid="true"` et connexion de l'input au message d'erreur via `aria-describedby`. Réinitialisation automatique dès la correction de la saisie.
 * **Design Responsive & Fluide** : Interface moderne conçue avec Flexbox et CSS Grid, optimisée pour les smartphones, tablettes et ordinateurs grâce aux Media Queries.
 * **Personnalisation Visuelle** : Intégration d'une image d'arrière-plan principale couvrant l'écran de manière fluide (`background-size: cover`).
-
 ---
 
 ## 📂 Structure du Dépôt
@@ -31,3 +30,4 @@ Le projet respecte scrupuleusement l'arborescence demandée :
 ├── images/
 │   └── mon-fond-meteo.jpg  (Image d'arrière-plan principale)
 └── README.md
+
